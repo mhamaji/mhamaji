@@ -14,12 +14,3 @@ I'm a software engineer with 7+ years in web and mobile development across React
 
 [Full profile](https://mhamaji.github.io/) · [Versão em português](https://mhamaji.github.io/pt/) · [LinkedIn](https://www.linkedin.com/in/mhamaji) · [Email](mailto:mhhomma@gmail.com)
 <!-- profile:end -->
-
-### Oi, eu sou o hamaji!
-
-[![Anurag's github stats](https://github-readme-stats.vercel.app/api?username=mhamaji)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mhamaji)](https://github.com/anuraghazra/github-readme-stats)
-
-<img src="https://img.shields.io/badge/-Ruby-red?logo=Ruby">
-
