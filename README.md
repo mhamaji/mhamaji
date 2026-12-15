@@ -1,7 +1,7 @@
 <!-- profile:start -->
 ## Mauricio Hamaji Homma
 
-**Software Engineer** · Mogi das Cruzes, São Paulo, Brazil
+**Software Engineer** · São Paulo, Brazil
 
 I'm a software engineer with 7+ years of experience building web and mobile products with React Native, React and TypeScript.
 
