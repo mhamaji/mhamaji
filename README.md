@@ -3,11 +3,11 @@
 
 **Software Engineer** · Mogi das Cruzes, São Paulo, Brazil
 
-I'm a software engineer with 7+ years in web and mobile development across React, React Native, Ruby on Rails, Django and Elixir. Since June 2024 I have built three production React Native apps at Mano, a delivery marketplace in Angola and Nigeria. I work end to end: features, analytics and attribution SDKs, deep linking, payments and app store releases.
+I'm a software engineer with 7+ years of experience building web and mobile products with React Native, React and TypeScript.
 
-| **7+** | **5** | **320+** | **280+** |
+| **7+** | **5** | **290+** | **132** |
 | :---: | :---: | :---: | :---: |
-| years building for web and mobile | production apps shipped | Jira tickets closed at Mano since 2024 | merged pull requests at Mano since 2024 |
+| years building for web and mobile | production apps shipped | merged pull requests at Mano since 2024 | code reviews at Mano since 2024 |
 
 **Now:** Software Engineer at Mano (Jun 2024 – Present)  
 **Stack:** React · React Native · TypeScript · JavaScript · iOS · Android
